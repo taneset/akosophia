@@ -67,6 +67,25 @@ export const sectors = [
   'Education', 'Insurance', 'Infrastructure', 'Finance', 'Retail', 'Healthcare', 'Government',
 ]
 
+// "How we start" — the AI Operations Audit entry point
+export const auditDeliverables = [
+  {
+    icon: 'bi-search',
+    title: 'Find the bottlenecks',
+    text: 'We pinpoint where work actually slows down across your teams — the friction that makes scaling feel heavier instead of easier.',
+  },
+  {
+    icon: 'bi-graph-up-arrow',
+    title: 'Map the real opportunities',
+    text: 'We map where AI and automation will genuinely save time and grow profit — not novelty, but measurable return.',
+  },
+  {
+    icon: 'bi-signpost-2-fill',
+    title: 'A 30–90 day roadmap',
+    text: 'You leave with a clear, sequenced plan to scale without the chaos — what to do first, next, and why.',
+  },
+]
+
 export const services = [
   {
     icon: 'bi-gear-wide-connected',

@@ -1,15 +1,15 @@
 import { Link } from 'react-router-dom'
-import Carousel from '../components/Carousel'
+import Hero from '../components/Hero'
 import Typewriter from '../components/Typewriter'
-import { pillars, blueprint, sectors, services, projects } from '../data'
+import { pillars, blueprint, sectors, auditDeliverables, services, projects } from '../data'
 
 export default function Home() {
   return (
     <>
-      <Carousel />
+      <Hero />
 
       {/* Welcome */}
-      <section className="bg-[#f4f4ff] py-20">
+      <section className="bg-[#f7f8fc] py-20">
         <div className="container-x text-center">
           <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">Welcome to AkoSophia</h2>
           <div className="title-accent" />
@@ -132,6 +132,49 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 4b. How we start — AI Operations Audit */}
+      <section className="bg-[#f7f8fc] py-24">
+        <div className="container-x">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="eyebrow mb-3 text-indigo-brand">How we work</p>
+            <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">
+              We don't start with tools — we start with how your work actually moves
+            </h2>
+            <p className="mt-5 text-lg leading-relaxed text-muted">
+              No demos. No buzzwords. No "AI ideas" chasing a problem. We begin by understanding
+              how work really flows through your business — so we know exactly where agents
+              belong before a single one is deployed.
+            </p>
+          </div>
+
+          <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-3xl border border-line bg-white shadow-soft">
+            <div className="bg-gradient-to-br from-navy to-indigo-deep p-8 text-center text-white sm:p-10">
+              <p className="eyebrow mb-2 text-gold">The entry point</p>
+              <h3 className="text-2xl font-extrabold sm:text-3xl">An AI Operations Audit</h3>
+              <p className="mx-auto mt-3 max-w-xl text-white/80">
+                For leaders running multi-team organisations where scaling has started to feel
+                heavier instead of easier. A focused, paid engagement that turns scattered AI use
+                into a plan.
+              </p>
+            </div>
+
+            <div className="grid gap-px bg-line sm:grid-cols-3">
+              {auditDeliverables.map((d) => (
+                <div key={d.title} className="bg-white p-7 text-center">
+                  <i className={`bi ${d.icon} text-3xl text-indigo-brand`} />
+                  <h5 className="mt-3 text-lg font-bold text-navy">{d.title}</h5>
+                  <p className="mt-2 text-sm text-muted">{d.text}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="p-8 text-center">
+              <Link to="/contact" className="btn-indigo">Book Your Audit</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 5. Final CTA */}
       <section className="bg-gradient-to-br from-indigo-brand to-indigo-deep py-24 text-center text-white">
         <div className="container-x">
@@ -169,6 +212,9 @@ export default function Home() {
         <div className="container-x text-center">
           <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">Our Projects</h2>
           <div className="title-accent" />
+          <p className="mx-auto max-w-2xl text-lg text-muted">
+            Production AI products we have designed, built, and shipped.
+          </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mx-auto lg:max-w-4xl">
             {projects.map((p) => (
               <a
@@ -176,13 +222,16 @@ export default function Home() {
                 href={p.url}
                 target="_blank"
                 rel="noreferrer"
-                className="group relative flex h-72 flex-col justify-end overflow-hidden rounded-2xl p-7 text-left text-white shadow-soft"
-                style={{ backgroundImage: `url('${p.img}')`, backgroundSize: 'cover', backgroundPosition: 'center' }}
+                className="group relative overflow-hidden rounded-2xl border border-line bg-white p-8 text-left shadow-soft transition-all hover:-translate-y-2 hover:shadow-lift"
               >
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 to-navy-deep/10 transition-opacity group-hover:from-navy-deep/95" />
+                <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-indigo-brand/5 transition-transform group-hover:scale-150" />
                 <div className="relative">
-                  <h4 className="text-2xl font-extrabold">{p.name}</h4>
-                  <span className="mt-3 inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-indigo-brand transition group-hover:bg-gold group-hover:text-navy">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-brand to-indigo-deep text-2xl font-extrabold text-white">
+                    {p.name[0]}
+                  </div>
+                  <h4 className="mt-5 text-2xl font-extrabold text-navy">{p.name}</h4>
+                  <p className="mt-1 text-sm text-muted">{p.url.replace('https://www.', '')}</p>
+                  <span className="mt-5 inline-flex items-center gap-2 font-semibold text-indigo-brand transition-all group-hover:gap-3">
                     Explore Project <i className="bi bi-arrow-right" />
                   </span>
                 </div>

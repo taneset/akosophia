@@ -28,13 +28,22 @@
            transition-all duration-200 hover:-translate-y-0.5;
   }
   .btn-indigo {
-    @apply btn bg-indigo-brand text-white hover:bg-[#3a0066];
+    @apply btn bg-indigo-brand text-white shadow-[0_8px_24px_-6px_rgba(124,58,237,0.6)] hover:bg-[#6d28d9];
+  }
+  .btn-grad {
+    @apply btn text-white shadow-[0_10px_30px_-8px_rgba(124,58,237,0.7)];
+    background-image: linear-gradient(110deg, #7c3aed 0%, #a855f7 45%, #22d3ee 100%);
+    background-size: 180% auto;
+    transition: background-position 0.4s ease, transform 0.2s ease;
+  }
+  .btn-grad:hover {
+    background-position: right center;
   }
   .btn-gold {
-    @apply btn bg-gold text-navy hover:bg-white;
+    @apply btn bg-gold text-navy hover:bg-amber-300;
   }
   .btn-outline {
-    @apply btn border border-white/30 text-white hover:bg-white/10;
+    @apply btn border border-white/25 text-white hover:border-white/50 hover:bg-white/10;
   }
   .eyebrow {
     @apply text-[13px] font-bold uppercase tracking-[0.2em];
@@ -46,5 +55,25 @@
   .card {
     @apply rounded-2xl border border-line bg-white transition-all duration-300
            hover:-translate-y-2 hover:shadow-lift;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(110deg, #a78bfa 0%, #e879f9 40%, #22d3ee 100%);
+    background-size: 200% auto;
+  }
+  .glass {
+    @apply rounded-2xl border border-white/10 bg-white/[0.06] backdrop-blur-xl;
+  }
+}
+
+@layer utilities {
+  /* faint dotted grid for dark hero backgrounds */
+  .bg-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
   }
 }
