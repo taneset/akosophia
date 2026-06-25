@@ -4,17 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        // dark surfaces
-        navy: '#181830',          // headings on light + dark-gradient end
-        'navy-deep': '#0a0a14',   // near-black hero background
-        // primary accent — electric violet
-        indigo: { brand: '#7c3aed', soft: '#a78bfa', deep: '#2e1065' },
-        // secondary accents
-        gold: '#fbbf24',          // warm amber
-        sky: '#22d3ee',           // cyan
-        ink: '#181830',
-        muted: '#6b7280',
-        line: '#e8e8f2',
+        // dark surfaces — warm espresso
+        navy: '#2c2419',          // headings on light + dark-gradient end
+        'navy-deep': '#1b1610',   // near-black warm brown (hero background)
+        // primary accent — terracotta / clay
+        indigo: { brand: '#b05c38', soft: '#d99873', deep: '#4a2f20' },
+        // secondary accents — all warm, no green
+        gold: '#c99a3f',          // muted ochre
+        sky: '#bb6f5a',           // dusty clay rose
+        ink: '#2c2620',
+        muted: '#7a7065',
+        line: '#e7e0d4',
+        cream: '#f5f1ea',         // warm light section background
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],

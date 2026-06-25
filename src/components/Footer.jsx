@@ -11,7 +11,7 @@ export default function Footer() {
             <span className="text-lg font-extrabold">AkoSophia</span>
           </div>
           <p className="mt-3 max-w-xs text-sm leading-relaxed">
-            Learning through wisdom. We help organisations go agent-native — based in
+            Learning through wisdom. We help organisations go agent-native, based in
             Aotearoa, New Zealand.
           </p>
         </div>

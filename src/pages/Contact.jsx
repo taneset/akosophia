@@ -35,11 +35,11 @@ export default function Contact() {
     <>
       <PageHero
         eyebrow="Get in touch"
-        title="Let's Build Together"
-        subtitle="Have a project in mind or want to make your organisation agent-native? Send us a message."
+        title="Let's put AI to work"
+        subtitle="Book a 30-minute call about where your people use AI today and where it could go. You'll leave with a clear next step."
       />
 
-      <section className="bg-[#f7f8fc] pb-24">
+      <section className="bg-cream pb-24">
         <div className="container-x max-w-2xl">
           <div className="-mt-12 rounded-2xl border border-line bg-white p-8 shadow-soft sm:p-10">
             <form onSubmit={onSubmit} className="space-y-5">

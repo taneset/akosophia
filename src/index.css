@@ -28,11 +28,11 @@
            transition-all duration-200 hover:-translate-y-0.5;
   }
   .btn-indigo {
-    @apply btn bg-indigo-brand text-white shadow-[0_8px_24px_-6px_rgba(124,58,237,0.6)] hover:bg-[#6d28d9];
+    @apply btn bg-indigo-brand text-white shadow-[0_8px_24px_-6px_rgba(176,92,56,0.55)] hover:bg-[#9a4d2d];
   }
   .btn-grad {
-    @apply btn text-white shadow-[0_10px_30px_-8px_rgba(124,58,237,0.7)];
-    background-image: linear-gradient(110deg, #7c3aed 0%, #a855f7 45%, #22d3ee 100%);
+    @apply btn text-white shadow-[0_10px_30px_-8px_rgba(176,92,56,0.6)];
+    background-image: linear-gradient(110deg, #9a4d2d 0%, #b05c38 45%, #c99a3f 100%);
     background-size: 180% auto;
     transition: background-position 0.4s ease, transform 0.2s ease;
   }
@@ -40,7 +40,7 @@
     background-position: right center;
   }
   .btn-gold {
-    @apply btn bg-gold text-navy hover:bg-amber-300;
+    @apply btn bg-gold text-white hover:bg-[#b8862f];
   }
   .btn-outline {
     @apply btn border border-white/25 text-white hover:border-white/50 hover:bg-white/10;
@@ -58,7 +58,7 @@
   }
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(110deg, #a78bfa 0%, #e879f9 40%, #22d3ee 100%);
+    background-image: linear-gradient(110deg, #d99873 0%, #c99a3f 45%, #b05c38 100%);
     background-size: 200% auto;
   }
   .glass {

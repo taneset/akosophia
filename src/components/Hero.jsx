@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import OrbitVisual from './OrbitVisual'
 
-const trust = ['PhD-led team', 'Production-grade governance', 'University of Auckland roots']
+const trust = ['PhD-led team', 'Production-grade governance']
 
 export default function Hero() {
   return (
@@ -18,23 +18,16 @@ export default function Hero() {
       <div className="container-x relative grid items-center gap-14 py-24 lg:grid-cols-[1.05fr_0.95fr] lg:py-28">
         {/* left: copy */}
         <div className="animate-fade-up">
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm font-medium text-white/85 backdrop-blur">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-gold" />
-            </span>
-            Agent-native, from Aotearoa New Zealand
-          </span>
-
-          <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl">
             Make your organisation{' '}
             <span className="text-gradient animate-gradient">agent-native</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-            Your people are already using AI to get ahead — one by one. We take it across the
+            Your people are already using AI to get ahead, one by one. We take it across the
             whole organisation: shared context, secure access, and the governance to let every
-            agent do real work. Then we hand it over, so your team runs it.
+            agent do real work. Then we hand it over so your team can run it, or stay alongside
+            you for as long as you need.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -60,7 +53,7 @@ export default function Hero() {
       {/* bottom wave divider */}
       <div className="relative -mb-px">
         <svg viewBox="0 0 1440 80" className="h-12 w-full sm:h-16" preserveAspectRatio="none">
-          <path fill="#f7f8fc" d="M0,40 C360,90 1080,-10 1440,40 L1440,80 L0,80 Z" />
+          <path fill="#f5f1ea" d="M0,40 C360,90 1080,-10 1440,40 L1440,80 L0,80 Z" />
         </svg>
       </div>
     </section>

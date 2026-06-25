@@ -1,10 +1,9 @@
 export const nav = [
   { label: 'Home', to: '/' },
   { label: 'Agent-Native', to: '/#agent-native' },
-  { label: 'Services', to: '/#services' },
+  { label: 'Engineering', to: '/#engineering' },
   { label: 'Projects', to: '/#projects' },
   { label: 'Team', to: '/team' },
-  { label: 'Blog', to: '/blog' },
   { label: 'Contact', to: '/contact' },
 ]
 
@@ -49,17 +48,17 @@ export const blueprint = [
   {
     icon: 'bi-diagram-3-fill',
     title: 'Your context and controls, built in',
-    text: 'Every agent works from one shared understanding of how your organisation runs — a single definition of what "good" looks like, wired together with the controls that keep it safe.',
+    text: 'Every agent works from one shared understanding of how your organisation runs, a single definition of what "good" looks like, wired together with the controls that keep it safe.',
   },
   {
     icon: 'bi-plug-fill',
     title: 'A catalogue of connectors to your systems',
-    text: 'A governed, discoverable catalogue of secure connectors to the systems your business runs on. Your people get an assistant that can act — not one that can only talk.',
+    text: 'A governed, discoverable catalogue of secure connectors to the systems your business runs on. Your people get an assistant that can act, not one that can only talk.',
   },
   {
     icon: 'bi-stars',
     title: 'The tools your people will actually use',
-    text: 'We choose and roll out the right assistants — whether that is Claude, Copilot, or ChatGPT — and drive real adoption across the whole organisation, not one team at a time.',
+    text: 'We choose and roll out the right assistants, whether that is Claude, Copilot, or ChatGPT, and drive real adoption across the whole organisation, not one team at a time.',
   },
 ]
 
@@ -67,22 +66,41 @@ export const sectors = [
   'Education', 'Insurance', 'Infrastructure', 'Finance', 'Retail', 'Healthcare', 'Government',
 ]
 
-// "How we start" — the AI Operations Audit entry point
+// "How we start", the AI Operations Audit entry point
 export const auditDeliverables = [
   {
     icon: 'bi-search',
     title: 'Find the bottlenecks',
-    text: 'We pinpoint where work actually slows down across your teams — the friction that makes scaling feel heavier instead of easier.',
+    text: 'We pinpoint where work actually slows down across your teams, the friction that makes scaling feel heavier instead of easier.',
   },
   {
     icon: 'bi-graph-up-arrow',
     title: 'Map the real opportunities',
-    text: 'We map where AI and automation will genuinely save time and grow profit — not novelty, but measurable return.',
+    text: 'We map where AI and automation will genuinely save time and grow profit, not novelty, but measurable return.',
   },
   {
     icon: 'bi-signpost-2-fill',
-    title: 'A 30–90 day roadmap',
-    text: 'You leave with a clear, sequenced plan to scale without the chaos — what to do first, next, and why.',
+    title: 'A 30 to 90 day roadmap',
+    text: 'You leave with a clear, sequenced plan to scale without the chaos, what to do first, next, and why.',
+  },
+]
+
+// The engineering depth behind the Blueprint
+export const disciplines = [
+  {
+    icon: 'bi-rocket-takeoff-fill',
+    title: 'Frontier Engineering',
+    text: 'We build on frontier models the day they ship. We benchmark each new release against your real tasks, pick the right model for each job, and design systems that get better as the models do, so you are never locked to capability that is already a step behind.',
+  },
+  {
+    icon: 'bi-cpu-fill',
+    title: 'Harness Engineering',
+    text: 'A model is only as good as the harness around it. We engineer the scaffolding that turns a raw model into a dependable agent: orchestration, tool and connector integration, context and memory, permissioning, and the guardrails that keep it inside the lines.',
+  },
+  {
+    icon: 'bi-clipboard2-data-fill',
+    title: 'Evaluation & Production',
+    text: 'What you cannot measure, you cannot ship. We build evaluation suites, monitoring, and rollback into every system, so agents are tested against real tasks before they reach production and watched closely after.',
   },
 ]
 
@@ -105,8 +123,24 @@ export const services = [
 ]
 
 export const projects = [
-  { name: 'SciTrue', img: '/img/scitrue.png', url: 'https://www.scitrue.org' },
-  { name: 'MentorFeed', img: '/img/b.png', url: 'https://www.mentorfeed.org' },
+  {
+    name: 'SciTrue',
+    logo: '/img/scitrue-logo.png',
+    url: 'https://www.scitrue.org',
+    blurb: 'AI that verifies scientific claims with clear, traceable evidence.',
+  },
+  {
+    name: 'SupervisoryLab',
+    logo: '/img/supervisorylab-logo.svg',
+    url: 'https://supervisorylab.com',
+    blurb: 'Personalised AI supervision that guides every stage of your project.',
+  },
+  {
+    name: 'MentorFeed',
+    logo: '/img/mentorfeed-logo.png',
+    url: 'https://www.mentorfeed.org',
+    blurb: 'AI supervision for supervisors and institutions, scaling guidance across every project.',
+  },
 ]
 
 export const team = [

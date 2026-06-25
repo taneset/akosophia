@@ -7,10 +7,10 @@ export default function Team() {
       <PageHero
         eyebrow="Our People"
         title="Meet Our Team"
-        subtitle="A rare blend of PhD-level research and real-world AI delivery — the combination that sets us apart."
+        subtitle="A rare blend of PhD-level research and real-world AI delivery, the combination that sets us apart."
       />
 
-      <section className="bg-[#f7f8fc] py-20">
+      <section className="bg-cream py-20">
         <div className="container-x grid max-w-4xl gap-8 md:grid-cols-2">
           {team.map((m) => (
             <div key={m.name} className="card flex flex-col items-center p-8 text-center">
