@@ -98,6 +98,16 @@ export const disciplines = [
     text: 'A model is only as good as the harness around it. We engineer the scaffolding that turns a raw model into a dependable agent: orchestration, tool and connector integration, context and memory, permissioning, and the guardrails that keep it inside the lines.',
   },
   {
+    icon: 'bi-cash-stack',
+    title: 'Cost-Smart by Design',
+    text: 'Frontier capability does not have to mean a frontier bill. We match each task to the right tool for the job, so you pay for the capability you actually need instead of the most expensive option by default, and your AI spend stays under control as you scale.',
+  },
+  {
+    icon: 'bi-shield-lock-fill',
+    title: 'Private & Safe by Default',
+    text: 'We choose the tools and infrastructure that respect your data privacy, the safety of your systems, and the sensitivity of your information, so moving faster never means giving up control of your data.',
+  },
+  {
     icon: 'bi-clipboard2-data-fill',
     title: 'Evaluation & Production',
     text: 'What you cannot measure, you cannot ship. We build evaluation suites, monitoring, and rollback into every system, so agents are tested against real tasks before they reach production and watched closely after.',
@@ -150,14 +160,14 @@ export const team = [
     role: 'Founder & CEO',
     img: '/img/neset.png',
     linkedin: 'https://www.linkedin.com/in/neset-tan/',
-    desc: 'Neşet holds a PhD in Artificial Intelligence, with a focus on generative AI, from the University of Auckland. He has worked as a researcher, lecturer, director, and lead developer in both academia and industry, contributing to innovative, industry-focused projects. He has collaborated with prestigious AI institutions, including the Allen Institute for AI and Microsoft AI. Neşet holds a second PhD degree in Mathematics.',
+    desc: 'Neşet holds a PhD in Artificial Intelligence, with a focus on generative AI, from the University of Auckland. He has worked as a researcher, lecturer, director, and lead developer in both academia and industry, contributing to innovative, industry-focused projects. He has worked with prestigious frontier AI labs, including the Allen Institute for AI, and is an award-winning AI developer and product designer. Neşet also holds a second PhD, in Mathematics.',
   },
   {
     name: 'Dr. Tim Hartill',
     role: 'Independent Director',
     img: '/img/tim.jpg',
     linkedin: 'https://nz.linkedin.com/in/tim-hartill-2355a',
-    desc: 'Tim has over 30 years of industry leadership experience across New Zealand, Australia, North America, and Asia. He led large international teams delivering enterprise software, integration, and cloud services for global clients. Tim holds a PhD in Artificial Intelligence from the University of Auckland.',
+    desc: 'Tim has over 30 years of industry leadership experience across New Zealand, Australia, North America, and Asia. He led large international teams delivering enterprise software, integration, and cloud services for global clients. Over a career spanning many software development and management roles, he served as a Director at Hewlett-Packard and held executive roles as Associate Director and General Manager at Datacom. Tim holds a PhD in Artificial Intelligence from the University of Auckland.',
   },
 ]
 

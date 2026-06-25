@@ -57,11 +57,15 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">The engineering behind it</h2>
           <div className="title-accent" />
           <p className="mx-auto max-w-2xl text-lg text-muted">
-            Three disciplines that turn a frontier model into a system you can trust in production.
+            The disciplines that turn a frontier model into a system you can trust in production,
+            on budget and with your data protected.
           </p>
-          <div className="mt-12 grid gap-6 text-left md:grid-cols-3">
+          <div className="mt-12 flex flex-wrap justify-center gap-6 text-left">
             {disciplines.map((d) => (
-              <div key={d.title} className="card p-8">
+              <div
+                key={d.title}
+                className="card w-full p-8 sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
+              >
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-brand to-indigo-deep text-2xl text-white">
                   <i className={`bi ${d.icon}`} />
                 </div>

@@ -19,15 +19,14 @@ export default function Hero() {
         {/* left: copy */}
         <div className="animate-fade-up">
           <h1 className="text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl">
-            Make your organisation{' '}
-            <span className="text-gradient animate-gradient">agent-native</span>
+            Unlock AI's{' '}
+            <span className="text-gradient animate-gradient">full potential</span>, across your
+            whole business
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-            Your people are already using AI to get ahead, one by one. We take it across the
-            whole organisation: shared context, secure access, and the governance to let every
-            agent do real work. Then we hand it over so your team can run it, or stay alongside
-            you for as long as you need.
+            Whether your people are just starting out or already racing ahead, we make AI shared,
+            secure, and governed, so every team gets the full value, safely.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
