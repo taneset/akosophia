@@ -132,6 +132,7 @@ export const projects = [
   {
     name: 'SupervisoryLab',
     logo: '/img/supervisorylab-logo.svg',
+    logoClass: 'max-h-14 w-auto max-w-[280px]',
     url: 'https://supervisorylab.com',
     blurb: 'Personalised AI supervision that guides every stage of your project.',
   },
@@ -139,7 +140,7 @@ export const projects = [
     name: 'MentorFeed',
     logo: '/img/mentorfeed-logo.png',
     url: 'https://www.mentorfeed.org',
-    blurb: 'AI supervision for supervisors and institutions, scaling guidance across every project.',
+    blurb: 'AI supervision for supervisors and institutions, scaling guidance across academic projects.',
   },
 ]
 
@@ -148,12 +149,14 @@ export const team = [
     name: 'Dr. Neşet Özkan TAN',
     role: 'Founder & CEO',
     img: '/img/neset.png',
+    linkedin: 'https://www.linkedin.com/in/neset-tan/',
     desc: 'Neşet holds a PhD in Artificial Intelligence, with a focus on generative AI, from the University of Auckland. He has worked as a researcher, lecturer, director, and lead developer in both academia and industry, contributing to innovative, industry-focused projects. He has collaborated with prestigious AI institutions, including the Allen Institute for AI and Microsoft AI. Neşet holds a second PhD degree in Mathematics.',
   },
   {
     name: 'Dr. Tim Hartill',
     role: 'Independent Director',
     img: '/img/tim.jpg',
+    linkedin: 'https://nz.linkedin.com/in/tim-hartill-2355a',
     desc: 'Tim has over 30 years of industry leadership experience across New Zealand, Australia, North America, and Asia. He led large international teams delivering enterprise software, integration, and cloud services for global clients. Tim holds a PhD in Artificial Intelligence from the University of Auckland.',
   },
 ]

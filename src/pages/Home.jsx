@@ -180,7 +180,7 @@ export default function Home() {
                     <img
                       src={p.logo}
                       alt={`${p.name} logo`}
-                      className="max-h-20 w-auto max-w-[200px] object-contain"
+                      className={`${p.logoClass || 'max-h-16 w-auto max-w-[190px]'} object-contain`}
                     />
                   </div>
                   {p.blurb && <p className="relative mt-3 text-sm text-muted">{p.blurb}</p>}
