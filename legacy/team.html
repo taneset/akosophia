@@ -4,67 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>AkoSophia - Team</title>
   <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f9f9f9;
-    }
-    .team-section {
-      padding: 60px 0;
-    }
-    .team-section h2 {
-      font-weight: 700;
-      margin-bottom: 20px;
-      color: #222;
-    }
-    .team-section p.lead {
-      font-size: 1.1rem;
-      color: #555;
-      max-width: 700px;
-      margin: 0 auto 50px auto;
-    }
-    .card-team {
-      border: none;
-      border-radius: 15px;
-      transition: transform 0.3s, box-shadow 0.3s;
-      overflow: hidden;
-    }
-    .card-team:hover {
-      transform: translateY(-10px);
-      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
-    }
+    body { background-color: #f7f8fc; }
+    .team-section { padding: 70px 0 40px; }
+    .card-team { overflow: hidden; }
     .card-team img {
       border-radius: 50%;
-      width: 160px;
-      height: 160px;
+      width: 150px;
+      height: 150px;
       object-fit: cover;
       display: block;
-      margin: 20px auto 0 auto;
-      border: 5px solid white;
+      margin: 28px auto 0;
+      border: 5px solid #fff;
+      box-shadow: 0 6px 18px rgba(16,24,40,0.12);
       background-color: #eee;
     }
-    .card-body {
-      text-align: center;
-      padding: 2rem 1.5rem 2.5rem;
-      background-color: white;
-      border-radius: 15px;
-      margin-top: 20px;
-    }
-    .card-body h5 {
+    .card-team .card-body { text-align: center; padding: 1.5rem 1.5rem 2.2rem; }
+    .card-team .card-body h5 { font-weight: 700; margin-top: 12px; }
+    .card-team .card-body p.role {
+      color: var(--indigo);
       font-weight: 600;
-      margin-top: 15px;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
     }
-    .card-body p.role {
-      color: #007BFF;
-      font-weight: 500;
-      margin-bottom: 15px;
-    }
-    .card-body p.desc {
-      font-size: 0.95rem;
-      color: #555;
-    }
+    .card-team .card-body p.desc { font-size: 0.95rem; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -92,14 +61,16 @@
     </div>
   </nav>
 
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Meet Our Team</h1>
+    <p>A rare blend of PhD-level research and real-world AI delivery &mdash; the combination that sets us apart.</p>
+    <div class="hero-accent"></div>
+  </section>
+
   <!-- Team Section -->
   <section class="team-section">
     <div class="container">
-      <h2 class="text-center">Meet Our Team</h2>
-      <p class="lead text-center mb-5">
-        We are proud to offer a rare blend of PhD-level expertise and real-world AI application, a combination that sets us apart in the AI space.
-      </p>
-
       <div class="row justify-content-center">
 
         <!-- Neset Ozkan Tan -->
@@ -143,10 +114,10 @@
   </section>
 
   <!-- Footer -->
-  <footer class="text-center py-3 bg-dark text-white">
-    <div class="d-flex justify-content-center align-items-center mb-2">
-      <img src="img/logot.png" alt="AkoSophia Logo" style="height: 30px; margin-right: 10px;">
-      <span>&copy; 2023 AkoSophia. All rights reserved.</span>
+  <footer class="text-center bg-dark text-white">
+    <div class="d-flex justify-content-center align-items-center">
+      <img src="img/logot.png" alt="AkoSophia Logo">
+      <span>&copy; 2026 AkoSophia. All rights reserved.</span>
     </div>
   </footer>
 

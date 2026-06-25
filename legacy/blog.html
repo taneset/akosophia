@@ -7,28 +7,20 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>AkoSophia - AI Insights & Innovations</title>
 
   <style>
-    html { scroll-behavior: smooth; }
-
-    /* Navbar logo same as index page */
-    .navbar-brand img {
-      height: 40px;
-      margin-right: 10px;
-    }
-
-    .card-title { font-size: 1.5rem; }
-    .card-body p { font-size: 1rem; }
-
-    .card { border-radius: 12px; transition: transform 0.3s ease, box-shadow 0.3s ease; }
-    .card:hover { transform: translateY(-5px); box-shadow: 0px 10px 25px rgba(0,0,0,0.1); }
-
-    h2 { font-weight: bold; margin-bottom: 30px; text-align: center; }
-    .container { max-width: 900px; margin: auto; }
-
-    a.btn-outline-primary { margin-top: 10px; }
-
+    body { background: #f7f8fc; }
+    .blog-wrap { max-width: 860px; margin: 0 auto; }
+    .card-title { font-size: 1.35rem; font-weight: 700; }
+    .card-body p { font-size: 1rem; color: var(--muted); }
+    .card-body p b { color: var(--ink); }
+    .card-body ul li { color: var(--muted); margin-bottom: 4px; }
+    .card-body h5 { color: var(--ink); }
+    .blog-byline { font-size: 0.9rem; color: var(--indigo) !important; font-style: normal; font-weight: 600; }
   </style>
 </head>
 <body>
@@ -56,9 +48,15 @@
     </div>
   </nav>
 
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>AI Insights &amp; Research</h1>
+    <p>How AI is shaping the world &mdash; solving real-world problems by capturing patterns and driving innovation.</p>
+    <div class="hero-accent"></div>
+  </section>
+
   <!-- Blog Section -->
-  <div class="container py-5">
-    <h2>Explore how AI is shaping the world. Discover how it can solve real-world problems by capturing patterns and driving innovation.</h2>
+  <div class="container py-5 blog-wrap">
 
     <!-- 1. Human Emotions & Breath
     <div class="card mb-4 shadow-sm border-0">
@@ -140,10 +138,10 @@
   </div>
 
 <!-- Footer -->
-<footer class="text-center py-3 bg-dark text-white">
-  <div class="d-flex justify-content-center align-items-center mb-2">
-    <img src="img/logot.png" alt="AkoSophia Logo" style="height: 40px; margin-right: 10px;">
-    <span>&copy; 2023 AkoSophia. All rights reserved.</span>
+<footer class="text-center bg-dark text-white">
+  <div class="d-flex justify-content-center align-items-center">
+    <img src="img/logot.png" alt="AkoSophia Logo">
+    <span>&copy; 2026 AkoSophia. All rights reserved.</span>
   </div>
 </footer>
 

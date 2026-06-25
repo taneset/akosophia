@@ -1,0 +1,154 @@
+export const nav = [
+  { label: 'Home', to: '/' },
+  { label: 'Agent-Native', to: '/#agent-native' },
+  { label: 'Services', to: '/#services' },
+  { label: 'Projects', to: '/#projects' },
+  { label: 'Team', to: '/team' },
+  { label: 'Blog', to: '/blog' },
+  { label: 'Contact', to: '/contact' },
+]
+
+export const slides = [
+  {
+    img: '/img/slider2.jpg',
+    title: 'Deploy AI Safely, Maximise Efficiency',
+    text: 'Reliable AI integration, process evaluation, and production-ready solutions.',
+  },
+  {
+    img: '/img/slider1.jpg',
+    title: 'AI Solutions for Real Workflows',
+    text: 'Mitigate risks and enhance productivity with custom AI integration.',
+  },
+  {
+    img: '/img/slider3.jpg',
+    title: 'From Evaluation to Production',
+    text: 'Integrate AI safely while boosting efficiency and performance.',
+  },
+]
+
+export const pillars = [
+  {
+    icon: 'bi-diagram-3-fill',
+    title: 'Process Evaluation',
+    text: 'Identify opportunities for AI while reducing risks and improving efficiency.',
+  },
+  {
+    icon: 'bi-shield-lock-fill',
+    title: 'Safe Integration',
+    text: 'Integrate AI securely into existing processes, protecting data and ensuring reliability.',
+  },
+  {
+    icon: 'bi-speedometer2',
+    title: 'Production Oversight',
+    text: 'Monitor AI in production to minimise risks and maximise performance.',
+  },
+]
+
+// Agent-native: "three things that have to work together"
+export const blueprint = [
+  {
+    icon: 'bi-diagram-3-fill',
+    title: 'Your context and controls, built in',
+    text: 'Every agent works from one shared understanding of how your organisation runs — a single definition of what "good" looks like, wired together with the controls that keep it safe.',
+  },
+  {
+    icon: 'bi-plug-fill',
+    title: 'A catalogue of connectors to your systems',
+    text: 'A governed, discoverable catalogue of secure connectors to the systems your business runs on. Your people get an assistant that can act — not one that can only talk.',
+  },
+  {
+    icon: 'bi-stars',
+    title: 'The tools your people will actually use',
+    text: 'We choose and roll out the right assistants — whether that is Claude, Copilot, or ChatGPT — and drive real adoption across the whole organisation, not one team at a time.',
+  },
+]
+
+export const sectors = [
+  'Education', 'Insurance', 'Infrastructure', 'Finance', 'Retail', 'Healthcare', 'Government',
+]
+
+export const services = [
+  {
+    icon: 'bi-gear-wide-connected',
+    title: 'How We Work',
+    text: 'We start with workshops to understand your challenges. Pilot projects validate solutions before full-scale AI deployment.',
+  },
+  {
+    icon: 'bi-lightbulb-fill',
+    title: 'Consulting & Advisory',
+    text: 'We provide readiness assessments, solution evaluations, and implementation strategies to guide businesses confidently.',
+  },
+  {
+    icon: 'bi-building',
+    title: 'Enterprise-Grade AI',
+    text: 'We design and deliver AI solutions built for scale, resilience, and compliance.',
+  },
+]
+
+export const projects = [
+  { name: 'SciTrue', img: '/img/scitrue.png', url: 'https://www.scitrue.org' },
+  { name: 'MentorFeed', img: '/img/b.png', url: 'https://www.mentorfeed.org' },
+]
+
+export const team = [
+  {
+    name: 'Dr. Neşet Özkan TAN',
+    role: 'Founder & CEO',
+    img: '/img/neset.png',
+    desc: 'Neşet holds a PhD in Artificial Intelligence, with a focus on generative AI, from the University of Auckland. He has worked as a researcher, lecturer, director, and lead developer in both academia and industry, contributing to innovative, industry-focused projects. He has collaborated with prestigious AI institutions, including the Allen Institute for AI and Microsoft AI. Neşet holds a second PhD degree in Mathematics.',
+  },
+  {
+    name: 'Dr. Tim Hartill',
+    role: 'Independent Director',
+    img: '/img/tim.jpg',
+    desc: 'Tim has over 30 years of industry leadership experience across New Zealand, Australia, North America, and Asia. He led large international teams delivering enterprise software, integration, and cloud services for global clients. Tim holds a PhD in Artificial Intelligence from the University of Auckland.',
+  },
+]
+
+export const posts = [
+  {
+    emoji: '👀',
+    title: 'AI Learns from Human Attention',
+    author: 'Neşet Özkan Tan et al.',
+    lead: 'Human eye patterns align closely with transformer attention. Early layers of AI models show the strongest human-model alignment. Architecture matters more than sheer model size.',
+    points: [
+      'Humans and AI often pay attention to the same words.',
+      'Better AI models can be designed by observing natural reading patterns.',
+    ],
+    url: 'https://aclanthology.org/2022.cmcl-1.9/',
+  },
+  {
+    emoji: '🧪',
+    title: 'AI That Verifies Scientific Claims',
+    author: 'Neşet Özkan Tan et al.',
+    lead: 'AI can check scientific claims reliably. It combines multiple sources to provide clear, traceable explanations for complex research findings.',
+    points: [
+      'Ensures scientific claims are accurate and trustworthy.',
+      'Links explanations to original research for transparency.',
+    ],
+    url: 'https://ojs.aaai.org/index.php/AAAI-SS/article/view/31209',
+  },
+  {
+    emoji: '🧬',
+    title: 'AI for Understanding Genetics',
+    author: 'Neşet Özkan Tan et al.',
+    lead: 'AI helps predict genetic traits and diseases. It identifies patterns in DNA that influence health, helping researchers understand complex genetics.',
+    points: [
+      'Helps predict risk for diseases like gout.',
+      'Focuses on the most important genetic factors.',
+    ],
+    url: 'https://doi.org/10.1101/2022.07.07.499217',
+  },
+  {
+    emoji: '🤖',
+    title: 'Smarter AI Without Huge Computers',
+    author: 'Tim Hartill et al.',
+    lead: 'Smaller AI models can handle big questions efficiently. By learning from multiple tasks, these models give fast, accurate answers without expensive computing.',
+    points: [
+      'Can answer new questions without prior examples.',
+      'Trained on a variety of tasks for broad reasoning.',
+      'Faster and more energy-efficient than large models.',
+    ],
+    url: 'https://arxiv.org/abs/2308.00946v2',
+  },
+]

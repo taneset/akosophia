@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-ink antialiased;
+  }
+  h1, h2, h3, h4, h5 {
+    @apply font-extrabold tracking-tight;
+    letter-spacing: -0.015em;
+  }
+  /* offset anchored sections for the sticky navbar */
+  section[id], [id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-content px-5 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold
+           transition-all duration-200 hover:-translate-y-0.5;
+  }
+  .btn-indigo {
+    @apply btn bg-indigo-brand text-white hover:bg-[#3a0066];
+  }
+  .btn-gold {
+    @apply btn bg-gold text-navy hover:bg-white;
+  }
+  .btn-outline {
+    @apply btn border border-white/30 text-white hover:bg-white/10;
+  }
+  .eyebrow {
+    @apply text-[13px] font-bold uppercase tracking-[0.2em];
+  }
+  .title-accent {
+    @apply mx-auto mt-4 mb-7 h-1 w-16 rounded
+           bg-gradient-to-r from-indigo-brand to-gold;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white transition-all duration-300
+           hover:-translate-y-2 hover:shadow-lift;
+  }
+}

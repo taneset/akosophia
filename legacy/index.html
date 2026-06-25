@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>AkoSophia - AI Integration & Deployment</title>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    h1, h2, h3, h4, h5, .navbar-brand { font-family: 'Inter', sans-serif; letter-spacing: -0.01em; }
+    section, .container, .container-fluid { scroll-margin-top: 80px; }
+
+    /* Hero readability overlay */
+    .carousel-item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(11,17,28,0.78) 0%, rgba(11,17,28,0.35) 55%, rgba(11,17,28,0.15) 100%);
+    }
+    #banner { position: relative; z-index: 2; max-width: 680px; }
+    #banner h2 { font-weight: 800; font-size: 2.6rem; }
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 15px;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    }
+    .wel-btn, .pr-btn {
+      background-color: indigo;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin-top: 10px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    .wel-btn:hover, .pr-btn:hover {
+      background-color: #4b0082cc;
+    }
+    .project-col {
+      color: white;
+      padding: 20px;
+      height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      border-radius: 12px;
+      margin: 10px;
+    }
+    .projecthead { font-size: 18px; }
+    .projectpara { font-size: 14px; }
+
+    /* AkoSophia section */
+    #akosophia-meaning {
+      background-color: #f4f4ff;
+      border-radius: 12px;
+      margin: 30px auto;
+      padding: 40px 20px;
+      max-width: 800px;
+    }
+
+    /* Logo styles */
+    .navbar-brand img, footer img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Agent-Native Blueprint */
+    #agent-native {
+      background: linear-gradient(160deg, #1B2A3D 0%, #2a1a4d 100%);
+      color: #fff;
+      padding: 80px 20px;
+    }
+    #agent-native .an-eyebrow {
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ebd329e8;
+      text-transform: uppercase;
+    }
+    #agent-native h2 { font-weight: 800; }
+    #agent-native .an-lead {
+      font-size: 19px;
+      line-height: 1.8;
+      color: #d6dbe6;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .an-pillar {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 28px 24px;
+      height: 100%;
+      transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+    }
+    .an-pillar:hover {
+      transform: translateY(-6px);
+      border-color: #ebd329e8;
+      background: rgba(255, 255, 255, 0.07);
+    }
+    .an-pillar i { font-size: 2rem; color: #8a7bff; }
+    .an-pillar h5 { margin-top: 14px; font-weight: 700; }
+    .an-pillar p { color: #c2c8d6; font-size: 14.5px; line-height: 1.6; }
+    .an-cta {
+      background-color: #ebd329e8;
+      color: #1B2A3D;
+      border: none;
+      font-weight: 700;
+      padding: 12px 28px;
+      border-radius: 10px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .an-cta:hover { transform: translateY(-2px); background-color: #fff; }
+
+    /* Agent-native — extended narrative */
+    .an-problem {
+      background: #f7f8fc;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .an-problem .an-eyebrow { color: var(--indigo); }
+    .an-problem h2 { color: var(--ink); font-weight: 800; max-width: 760px; margin: 8px auto 18px; }
+    .an-problem p { color: var(--muted); font-size: 1.12rem; line-height: 1.85; max-width: 760px; margin: 0 auto; }
+
+    .an-features { padding: 80px 20px; }
+    .an-feature {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      padding: 30px 28px;
+      height: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .an-feature:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .an-feature .an-ic {
+      width: 52px; height: 52px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--indigo), var(--purple-2));
+      color: #fff; font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+    .an-feature h5 { font-weight: 700; margin-bottom: 8px; }
+    .an-feature p { color: var(--muted); font-size: 0.97rem; margin: 0; }
+
+    .an-quote {
+      background: linear-gradient(160deg, #1B2A3D 0%, #2a1a4d 100%);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .an-quote .an-q-text { font-size: 1.5rem; font-weight: 600; line-height: 1.55; max-width: 860px; margin: 0 auto 18px; }
+    .an-quote .an-q-sub { color: #cdd4e2; max-width: 760px; margin: 0 auto; font-size: 1.05rem; }
+
+    .an-handover { padding: 80px 20px; text-align: center; }
+    .sector-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+    .sector-badge {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 9px 20px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+    }
+    .sector-badge:hover { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+
+    .an-final {
+      background: linear-gradient(135deg, var(--indigo) 0%, #2a1a4d 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .an-final h2 { color: #fff; font-weight: 800; }
+    .an-final p { color: #e3e6f0; max-width: 620px; margin: 12px auto 28px; font-size: 1.08rem; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="img/logot.png" alt="AkoSophia Logo"> 
+        AkoSophia
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#agent-native">AGENT-NATIVE</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">PROJECTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">TEAM</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExampleInterval" class="carousel slide pb-4" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background: url('img/slider2.jpg'); background-size: cover; height: 800px;" data-bs-interval="10000">
+        <div class="row1 text-white" id="banner">
+          <h2 class="pt-2 pb-2">Deploy AI Safely, Maximize Efficiency</h2>
+          <p>Reliable AI integration, process evaluation, and production-ready solutions</p>
+          <button class="btn btn-warning" onclick="location.href='#services'">Explore Our Approach</button>
+          <button class="btn btn-primary" onclick="location.href='contact.html'">Start Your Project</button>
+          <p class="text-white mt-2" style="font-size:14px;">Tailored AI solutions designed to fit your business needs.</p>
+        </div>
+      </div>
+      <div class="carousel-item" style="background: url('img/slider1.jpg'); background-size:cover; height:800px;" data-bs-interval="2000">
+        <div class="row1" id="banner">
+          <h2 class="pt-2 pb-2">AI Solutions for Real Workflows</h2>
+          <p>Mitigate risks and enhance productivity with custom AI integration.</p>
+          <button class="btn btn-warning" onclick="location.href='#services'">Explore Our Approach</button>
+          <button class="btn btn-primary" onclick="location.href='contact.html'">Start Your Project</button>
+        </div>
+      </div>
+      <div class="carousel-item" style="background: url('img/slider3.jpg'); background-size: cover; height: 800px;">
+        <div class="row1 text-white" id="banner">
+          <h2 class="pt-2 pb-2">From Evaluation to Production</h2>
+          <p>Integrate AI safely while boosting efficiency and performance.</p>
+          <button class="btn btn-warning" onclick="location.href='#services'">Explore Our Approach</button>
+          <button class="btn btn-primary" onclick="location.href='contact.html'">Start Your Project</button>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+
+
+
+
+  <!-- Welcome -->
+  <div class="container-fluid pb-5" style="background-color: #f4f4ff; border-radius: 12px; padding: 60px 20px; max-width: 900px; margin: 40px auto;">
+    <h2 class="text-center pt-3 pb-4" style="color: #1B2A3D;"><b>Welcome to AkoSophia</b></h2>
+    <div class="row text-center justify-content-center">
+      <div class="col-md-8">
+        <p class="welcome-para" style="font-size: 18px; color: #1B2A3D; line-height: 1.8;">
+          We specialize in deploying AI in production, ensuring data privacy, and integrating AI solutions tailored to your business workflows.
+        </p>
+        <p class="welcome-para" style="font-size: 18px; color: #1B2A3D; line-height: 1.8; font-weight: 500;">
+          Our mission is to make AI accessible, reliable, and impactful.
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container">
+    <div class="row justify-content-center pt-5 g-4">
+      <div class="col-md-4 text-center">
+        <h1><i class="bi bi-diagram-3-fill" style="color: indigo;"></i></h1>
+        <h5 class="pt-3" style="color: indigo;">PROCESS EVALUATION</h5>
+        <p class="text-muted">Identify opportunities for AI while reducing risks and improving efficiency.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <h1><i class="bi bi-shield-lock-fill" style="color: indigo;"></i></h1>
+        <h5 class="pt-3" style="color: indigo;">SAFE INTEGRATION</h5>
+        <p class="text-muted">Integrate AI securely into existing processes, protecting data and ensuring reliability.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <h1><i class="bi bi-speedometer2" style="color: indigo;"></i></h1>
+        <h5 class="pt-3" style="color: indigo;">PRODUCTION OVERSIGHT</h5>
+        <p class="text-muted">Monitor AI in production to minimize risks and maximize performance.</p>
+      </div>
+    </div>
+  </div>
+
+ <!-- AkoSophia Meaning -->
+<div class="container text-center py-5" id="akosophia-meaning" style="background-color: #1B2A3D; color: white;">
+    
+    <h2>What is <b>AkoSophia</b>?</h2>
+    <img src="img/logo.png" alt="AkoSophia Logo" style="width: 50%; max-width: 200px;"> 
+    <p id="akosophia-text" style="font-size: 18px; color: white;">
+        AkoSophia specializes in deploying AI in production, ensuring data privacy, and integrating AI solutions into businesses.
+    </p>
+</div>
+
+<!-- Services -->
+<div class="container py-5" id="services">
+    <h2 class="text-center pb-5"><b>Our Services</b></h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 text-center p-4 service-card">
+                <div class="card-body">
+                    <h1><i class="bi bi-gear-wide-connected" style="color: indigo;"></i></h1>
+                    <h5 class="card-title mt-3">How We Work</h5>
+                    <p>We start with workshops to understand your challenges. Pilot projects validate solutions before full-scale AI deployment.</p>
+                    <!-- <button type="submit" class="wel-btn" onclick="location.href='contact.html'">Explore More</button> -->
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 text-center p-4 service-card">
+                <div class="card-body">
+                    <h1><i class="bi bi-lightbulb-fill" style="color: #ebd329e8;"></i></h1>
+                    <h5 class="card-title mt-3">Consulting & Advisory</h5>
+                    <p>We provide readiness assessments, solution evaluations, and implementation strategies to guide businesses confidently.</p>
+                    <!-- <button type="submit" class="wel-btn" onclick="location.href='contact.html'">Explore More</button> -->
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 text-center p-4 service-card">
+                <div class="card-body">
+                    <h1><i class="bi bi-building" style="color: indigo;"></i></h1>
+                    <h5 class="card-title mt-3">Enterprise-Grade AI</h5>
+                    <p>We design and deliver AI solutions built for scale, resilience, and compliance.</p>
+                    <!-- <button type="submit" class="wel-btn" onclick="location.href='contact.html'">Explore More</button> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============ AGENT-NATIVE BLUEPRINT ============ -->
+<div id="agent-native"></div>
+
+<!-- 1. The problem -->
+<section class="an-problem">
+  <div class="container">
+    <p class="an-eyebrow mb-2">The Agent-Native Blueprint</p>
+    <h2>Personal AI wins stay personal</h2>
+    <p>
+      Your people already reach for AI on their own, and they are getting quicker at their
+      own work. But what they learn lives in their heads, the way they connect to systems is
+      improvised, and none of it compounds for the team. Productivity stays capped at one
+      person at a time &mdash; while ungoverned, shadow usage quietly grows alongside it.
+    </p>
+  </div>
+</section>
+
+<!-- 2. Three things have to work together -->
+<section class="an-features">
+  <div class="container text-center">
+    <h2 class="section-title">Three things have to work together</h2>
+    <div class="title-accent"></div>
+    <p class="section-sub">
+      Not a clever prompt here and a private workaround there &mdash; context, access, and
+      guardrails, for everyone.
+    </p>
+
+    <div class="row g-4 text-start">
+      <div class="col-lg-4">
+        <div class="an-feature">
+          <div class="an-ic"><i class="bi bi-diagram-3-fill"></i></div>
+          <h5>Your context and controls, built in</h5>
+          <p>Every agent works from one shared understanding of how your organisation runs &mdash;
+             a single definition of what "good" looks like, wired together with the controls
+             that keep it safe.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="an-feature">
+          <div class="an-ic"><i class="bi bi-plug-fill"></i></div>
+          <h5>A catalogue of connectors to your systems</h5>
+          <p>A governed, discoverable catalogue of secure connectors to the systems your business
+             runs on. Your people get an assistant that can act &mdash; not one that can only talk.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="an-feature">
+          <div class="an-ic"><i class="bi bi-stars"></i></div>
+          <h5>The tools your people will actually use</h5>
+          <p>We choose and roll out the right assistants &mdash; whether that is Claude, Copilot,
+             or ChatGPT &mdash; and drive real adoption across the whole organisation, not one
+             team at a time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Governance enables autonomy -->
+<section class="an-quote">
+  <div class="container">
+    <p class="an-eyebrow mb-3">Governance is what makes autonomy safe</p>
+    <p class="an-q-text">
+      Once your agents share the same context and have secure, governed access to your systems,
+      you can give them far more autonomy &mdash; without lying awake about what might go wrong.
+    </p>
+    <p class="an-q-sub">
+      The guardrails are what make autonomy safe; the autonomy is where the productivity comes
+      from. It is the same discipline we have applied to keeping AI in production in demanding,
+      research-grade environments &mdash; rooted in our work at the University of Auckland.
+    </p>
+  </div>
+</section>
+
+<!-- 4. Built to hand over -->
+<section class="an-handover">
+  <div class="container">
+    <h2 class="section-title">Built to hand over, so your team owns it</h2>
+    <div class="title-accent"></div>
+    <p class="section-sub">
+      We bring the discipline of running AI in production to your governance, your context, and
+      your security model &mdash; then transfer the capability so your team runs the practice
+      after we step back. The Blueprint is designed for regulated, high-stakes sectors:
+    </p>
+    <div class="sector-row">
+      <span class="sector-badge">Education</span>
+      <span class="sector-badge">Insurance</span>
+      <span class="sector-badge">Infrastructure</span>
+      <span class="sector-badge">Finance</span>
+      <span class="sector-badge">Retail</span>
+      <span class="sector-badge">Healthcare</span>
+      <span class="sector-badge">Government</span>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Final CTA -->
+<section class="an-final">
+  <div class="container">
+    <p class="an-eyebrow mb-2" style="color:#ebd329;">Talk to us about going agent-native</p>
+    <h2>Hand the grind to agents &mdash; give your people back the work worth doing</h2>
+    <p>
+      Book a 30-minute call about where your people use AI today and where it could go.
+      You will leave with a clear next step.
+    </p>
+    <button class="an-cta" onclick="location.href='contact.html'">Get in Touch &rarr;</button>
+  </div>
+</section>
+
+<!-- Projects -->
+<div class="container py-5" id="projects" location="#projects">
+  <h2 class="text-center pb-4"><b>Our Projects</b></h2>
+  <div class="row justify-content-center g-4">
+    <div class="col-md-5 project-col text-center" style="background: url('img/scitrue.png') center/cover no-repeat; height: 300px; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px;">
+      <h4 class="projecthead"><b>SciTrue</b></h4>
+      <a href="https://www.scitrue.org">
+        <button type="submit" class="wel-btn" onclick="location.href='contact.html'">Explore Project</button>
+      </a>
+    </div>
+
+    <div class="col-md-5 project-col text-center" style="background: url('img/b.png') center/cover no-repeat; height: 300px; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px;">
+      <h4 class="projecthead"><b>MentorFeed</b></h4>
+       <a href="https://www.mentorfeed.org">
+        <button type="submit" class="wel-btn" onclick="location.href='contact.html'">Explore Project</button>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Add this CSS somewhere in your <style> or CSS file -->
+<style>
+  .btn-indigo {
+    background-color: indigo;
+    color: white;
+    border: none;
+  }
+
+  .btn-indigo:hover {
+    background-color: #4b0082; /* slightly darker indigo on hover */
+  }
+</style>
+
+  <!--  -->
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <img src="img/logot.png" alt="AkoSophia Logo"> 
+    <p>&copy; 2026 AkoSophia. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+ <!-- Typing Animation Script -->
+<script>
+  const output = document.getElementById('akosophia-text');
+  const textNormal = "AkoSophia combines 'Ako', meaning learning in Māori, with 'Sophia', meaning wisdom in Greek. We are based in Aotearoa (New Zealand). Our vision can be summarized by ";
+  const textStyled = "Learning through wisdom.";
+  let index = 0, part = 0, styledIndex = 0;
+
+  function typeWriter() {
+    if (part === 0) {
+      if (index < textNormal.length) {
+        output.innerHTML += textNormal.charAt(index);
+        index++;
+        setTimeout(typeWriter, 50);
+      } else {
+        part = 1;
+        // Change the color here to white
+        output.innerHTML += "<span style='font-family: Arial Black, sans-serif; color: white;'></span>";
+        setTimeout(typeWriter, 50);
+      }
+    } else if (part === 1) {
+      const span = output.querySelector('span');
+      if (styledIndex < textStyled.length) {
+        span.innerHTML += textStyled.charAt(styledIndex);
+        styledIndex++;
+        setTimeout(typeWriter, 50);
+      }
+    }
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    if(entries[0].isIntersecting) {
+      typeWriter();
+      observer.unobserve(output);
+    }
+  }, { threshold: 0.5 });
+
+  observer.observe(output);
+</script>
+
+</html>
